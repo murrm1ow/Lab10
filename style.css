@@ -1,0 +1,76 @@
+/* ===== Загальні стилі для body ===== */
+body {
+    background-image: url("images/photo1.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #F0F8FF;
+    font-family: Arial, sans-serif;
+    font-size: 14pt;
+    color: #1A1A2E;
+    margin: 20px 5%; /* відступи ліворуч/праворуч 5% */
+}
+
+/* ===== Абзаци ===== */
+p {
+    text-indent: 40px;        /* «червоний рядок» */
+    text-align: justify;      /* вирівнювання по ширині */
+    font-style: italic;       /* курсив */
+    font-size: 14pt;
+    line-height: 1.5;
+    margin-left: 5%;          /* відступ від лівого краю */
+    margin-right: 5%;         /* відступ від правого краю */
+}
+
+/* ===== Заголовок 1-го рівня ===== */
+h1 {
+    font-weight: bold;        /* жирний */
+    text-align: center;       /* по центру */
+    color: #8B0000;           /* темно-червоний */
+    font-style: normal;       /* нормальний стиль */
+    font-size: 28pt;
+}
+
+/* ===== Рисунки ===== */
+img {
+    border: 2px solid #008080;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+/* Класи для розташування рисунків відносно тексту */
+.left-img {
+    float: left;
+    margin: 5px 15px 5px 0;
+}
+
+.right-img {
+    float: right;
+    margin: 5px 0 5px 15px;
+}
+
+.center-img {
+    display: block;
+    margin: 10px auto;
+}
+
+/* ===== Посилання ===== */
+a:link {                 /* не відвідане */
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:active {               /* активне (в момент кліку) */
+    color: #0000FF;
+    text-decoration: none;
+}
+
+a:visited {              /* відвідане */
+    color: DarkBlue;
+    text-decoration: none;
+}
+
+a:hover {                /* при наведенні курсора */
+    color: Red;
+    text-decoration: underline;
+}
